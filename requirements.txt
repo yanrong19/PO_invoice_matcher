@@ -1,0 +1,8 @@
+anthropic
+supabase
+pydantic
+structlog
+python-dotenv
+reportlab
+Pillow
+streamlit

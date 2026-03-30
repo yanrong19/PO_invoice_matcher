@@ -1,0 +1,39 @@
+# ═══════════════════════════════════════════════════════════════════
+#  .gitignore — Keeps secrets and junk out of your repo
+# ═══════════════════════════════════════════════════════════════════
+#
+#  WHAT THIS FILE DOES:
+#      Tells git to ignore certain files so they never get committed.
+#      Most importantly, it prevents your .env file (which contains
+#      API keys and passwords) from being pushed to GitHub.
+#
+#  WHAT TO CHANGE:
+#      Add lines as needed if your project generates other files
+#      you don't want committed (e.g., large data files, model weights).
+#
+
+# ── Secrets (NEVER commit these) ─────────────────────────────────
+.env
+*.pem
+*.key
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+env/
+
+# ── Run artifacts ────────────────────────────────────────────────
+run_log.json
+*.log
+logs/
+
+# ── IDE / OS ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
