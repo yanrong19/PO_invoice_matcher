@@ -1,0 +1,23 @@
+{
+  "po_number": "PO-013",
+  "vendor_name": "Deep Blue Seafoods Ltd",
+  "date": "2025-04-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Dungeness Crab Whole (1.5kg, live-weight)",
+      "quantity": 60,
+      "unit_price": 42.0,
+      "total": 2520.0
+    },
+    {
+      "line_number": 2,
+      "description": "Razor Clams (500g, fresh)",
+      "quantity": 120,
+      "unit_price": 11.5,
+      "total": 1380.0
+    }
+  ],
+  "total_amount": 3900.0
+}

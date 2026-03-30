@@ -1,0 +1,8 @@
+invoice_number,INV-16001
+po_number,PO-016
+vendor_name,Southern Seas Trading Co.
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Mahi-Mahi Loins (1kg, skinless, IQF)",150,22.0,3300.0
+2,"Swordfish Steaks (200g, fresh)",80,31.5,2520.0

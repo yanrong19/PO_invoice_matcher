@@ -1,0 +1,9 @@
+invoice_number,INV-11001
+po_number,PO-011
+vendor_name,Scottish Highlands Salmon Co.
+date,2025-03-25
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Scottish Farmed Salmon Portions (200g, skin-on)",500,12.5,6250.0
+2,"Smoked Trout Fillets (250g, vacuum-packed)",300,8.75,2625.0

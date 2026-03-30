@@ -1,0 +1,8 @@
+invoice_number,INV-17001
+po_number,
+vendor_name,Unnamed Fisheries Co.
+date,2025-04-20
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Assorted Fresh Fish (1kg, market price)",40,15.0,600.0

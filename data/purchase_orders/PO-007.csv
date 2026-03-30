@@ -1,0 +1,8 @@
+po_number,PO-007
+vendor_name,Faroe Islands Fisheries Ltd
+date,2025-03-06
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Atlantic Halibut Portions (1kg, skin-on)",300,34.0,10200.0
+2,"Smoked Haddock Fillets (500g, natural smoke)",200,19.5,3900.0

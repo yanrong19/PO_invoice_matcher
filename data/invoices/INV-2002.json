@@ -1,0 +1,17 @@
+{
+  "invoice_number": "INV-2002",
+  "po_number": "PO-002",
+  "vendor_name": "Thai Ocean Trading Co.",
+  "date": "2025-03-18",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 2,
+      "description": "Black Tiger Shrimp (500g pack, head-on)",
+      "quantity": 300,
+      "unit_price": 28.5,
+      "total": 8550.0
+    }
+  ],
+  "total_amount": 8550.0
+}

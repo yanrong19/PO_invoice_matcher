@@ -1,0 +1,24 @@
+{
+  "invoice_number": "INV-7001",
+  "po_number": "PO-007",
+  "vendor_name": "Faroe Islands Fisheries LLC",
+  "date": "2025-03-19",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Atlantic Halibut Portions (1kg, skin-on)",
+      "quantity": 300,
+      "unit_price": 34.0,
+      "total": 10200.0
+    },
+    {
+      "line_number": 2,
+      "description": "Smoked Haddock Fillets (500g, natural smoke)",
+      "quantity": 200,
+      "unit_price": 19.5,
+      "total": 3900.0
+    }
+  ],
+  "total_amount": 14100.0
+}

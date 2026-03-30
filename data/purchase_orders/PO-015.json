@@ -1,0 +1,23 @@
+{
+  "po_number": "PO-015",
+  "vendor_name": "Arctic Waters AS",
+  "date": "2025-04-03",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Greenland Halibut Steaks (200g, frozen)",
+      "quantity": 200,
+      "unit_price": 18.75,
+      "total": 3750.0
+    },
+    {
+      "line_number": 2,
+      "description": "Arctic Char Fillets (500g, vacuum-packed)",
+      "quantity": 100,
+      "unit_price": 24.0,
+      "total": 2400.0
+    }
+  ],
+  "total_amount": 6150.0
+}

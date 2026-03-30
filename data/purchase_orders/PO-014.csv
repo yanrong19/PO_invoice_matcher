@@ -1,0 +1,8 @@
+po_number,PO-014
+vendor_name,Coral Reef Exports Pte Ltd
+date,2025-04-02
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Red Snapper Fillets (1kg, skinless)",80,26.0,2080.0
+2,"Barramundi Whole (800g–1.2kg, fresh)",50,19.5,975.0

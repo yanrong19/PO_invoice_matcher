@@ -1,0 +1,30 @@
+{
+  "po_number": "PO-012",
+  "vendor_name": "Southern Ocean Exports Pty Ltd",
+  "date": "2025-03-13",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "King Prawns (800g bag, shell-on)",
+      "quantity": 400,
+      "unit_price": 16.0,
+      "total": 6400.0
+    },
+    {
+      "line_number": 2,
+      "description": "Barramundi Fillets (1kg, skin-off)",
+      "quantity": 250,
+      "unit_price": 21.0,
+      "total": 5250.0
+    },
+    {
+      "line_number": 3,
+      "description": "Moreton Bay Bugs (whole, 500g)",
+      "quantity": 180,
+      "unit_price": 29.5,
+      "total": 5310.0
+    }
+  ],
+  "total_amount": 16960.0
+}

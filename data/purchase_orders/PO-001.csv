@@ -1,0 +1,9 @@
+po_number,PO-001
+vendor_name,Nordic Seafood Exports AS
+date,2025-03-01
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,Atlantic Salmon Fillets (5kg box),200,45.0,9000.0
+2,Norwegian Mackerel (2kg pack),150,18.5,2775.0
+3,Yellowfin Tuna Steaks (1kg vacuum pack),100,62.0,6200.0

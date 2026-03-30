@@ -1,0 +1,8 @@
+invoice_number,INV-1003
+po_number,PO-001
+vendor_name,Nordic Seafood Exports AS
+date,2025-03-15
+currency,USD
+
+line_number,description,quantity,unit_price,total
+3,Yellowfin Tuna Steaks (1kg vacuum pack),100,62.0,6200.0

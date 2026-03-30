@@ -1,0 +1,8 @@
+invoice_number,INV-9901
+po_number,PO-999
+vendor_name,Unknown Supplier
+date,2025-03-20
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Mixed Seafood Platter (1kg, assorted)",50,35.0,1750.0

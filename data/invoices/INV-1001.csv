@@ -1,0 +1,8 @@
+invoice_number,INV-1001
+po_number,PO-001
+vendor_name,Nordic Seafood Exports AS
+date,03/15/2025
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,Atlantic Salmon Fillets (5kg box),200,45.0,9000.0

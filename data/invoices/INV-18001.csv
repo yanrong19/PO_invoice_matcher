@@ -1,0 +1,7 @@
+po_number,PO-013
+vendor_name,Deep Blue Seafoods Ltd
+date,2025-04-14
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Dungeness Crab Whole (1.5kg, live-weight)",60,42.0,2520.0

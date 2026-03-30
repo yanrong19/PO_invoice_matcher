@@ -1,0 +1,10 @@
+invoice_number,INV-6001
+po_number,PO-006
+vendor_name,Atlantic Shellfish Co.
+date,2025-03-17
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Whole Lobster Tails (170g, frozen)",150,28.0,4200.0
+2,"Sea Scallops (500g, dry-packed)",200,22.5,4500.0
+3,Handling & Cold-Chain Packaging Fee,1,350.0,350.0

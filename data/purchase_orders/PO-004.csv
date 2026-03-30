@@ -1,0 +1,10 @@
+po_number,PO-004
+vendor_name,Bering Sea Crab Company
+date,2025-03-10
+currency,USD
+notes,URGENT - Q1 close deadline. Contact: j.smith@beringcrab.com / +1-907-555-0142
+
+line_number,description,quantity,unit_price,total
+1,"Blue Swimming Crab Meat (454g tin, lump)",200,38.0,7600.0
+2,Snow Crab Legs (2kg cluster pack),120,55.0,6600.0
+3,"King Crab Clusters (1.5kg, split legs)",80,92.0,7360.0

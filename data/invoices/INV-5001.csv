@@ -1,0 +1,8 @@
+invoice_number,INV-5001
+po_number,PO-005
+vendor_name,Mediterranean Catch SRL
+date,2025-03-24
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"European Seabass Portions (whole, 1-2kg)",180,41.0,7380.0

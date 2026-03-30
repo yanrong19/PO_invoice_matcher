@@ -1,0 +1,23 @@
+{
+  "po_number": "PO-003",
+  "vendor_name": "Iceland Fresh Fish Ltd",
+  "date": "2025-03-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Pacific Cod Loins (2kg box, skinless)",
+      "quantity": 400,
+      "unit_price": 22.0,
+      "total": 8800.0
+    },
+    {
+      "line_number": 2,
+      "description": "Alaskan Pollock Fillets (1kg pack, boneless)",
+      "quantity": 250,
+      "unit_price": 15.75,
+      "total": 3937.5
+    }
+  ],
+  "total_amount": 12737.5
+}

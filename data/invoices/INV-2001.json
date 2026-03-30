@@ -1,0 +1,18 @@
+{
+  "invoice_number": "INV-2001",
+  "po_number": "PO-002",
+  "vendor_name": "Thai Ocean Trading Co.",
+  "date": "2025-03-18",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Tiger Prawns  (1kg bag, 16/20 count)",
+      "quantity": 500,
+      "unit_price": 35.0,
+      "total": 17500.0
+    }
+  ],
+  "total_amount": 17500.0,
+  "notes": "Price adjusted per revised supplier quote dated 2025-03-10"
+}

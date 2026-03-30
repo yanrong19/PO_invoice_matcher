@@ -1,0 +1,8 @@
+invoice_number,INV-1002
+po_number,PO-001
+vendor_name,Nordic Seafood Exports AS 
+date,2025-03-15
+currency,USD
+
+line_number,description,quantity,unit_price,total
+2,Norwegian Mackerel (2kg pack),150,18.5,2775.0

@@ -1,0 +1,6 @@
+vendor_name,Mystery Vendor Ltd
+date,2025-04-05
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,Unknown Product,10,50.0,500.0

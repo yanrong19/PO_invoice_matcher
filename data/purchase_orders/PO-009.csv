@@ -1,0 +1,8 @@
+po_number,PO-009
+vendor_name,Iberian Seafood Partners SL
+date,2025-03-07
+currency,USD
+
+line_number,description,quantity,unit_price,total
+1,"Octopus (cleaned, 1kg portions)",120,18.0,2160.0
+2,"Squid Tubes (500g, IQF)",250,9.5,2375.0

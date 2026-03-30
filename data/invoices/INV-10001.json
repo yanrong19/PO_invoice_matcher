@@ -1,0 +1,24 @@
+{
+  "invoice_number": "INV-10001",
+  "po_number": "PO-010",
+  "vendor_name": "Pacific Rim Seafoods Inc.",
+  "date": "2025-03-23",
+  "currency": "USD",
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Yellowtail Amberjack Fillets (1kg, sashimi-grade)",
+      "quantity": 7,
+      "unit_price": 14.29,
+      "total": 100.0
+    },
+    {
+      "line_number": 2,
+      "description": "Bluefin Tuna Belly Strips (500g, frozen)",
+      "quantity": 12,
+      "unit_price": 67.5,
+      "total": 810.0
+    }
+  ],
+  "total_amount": 910.0
+}
